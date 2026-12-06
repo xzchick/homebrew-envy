@@ -1,6 +1,6 @@
 cask "envy-terminal" do
-  version "0.1.0"
-  sha256 "ee600133a1b9f67b25589cc7cb68353b86689f503b7f0a63bbe310890f9c9e43"
+  version "0.2.0"
+  sha256 "7aab286bbbe908a268447e8954420e53679a8e1ed7b027455cc26fd07aceceb9"
 
   url "https://github.com/xzchick/envy-terminal/releases/download/v#{version}/envy-terminal-v#{version}-macos-arm64.tar.gz",
       verified: "github.com/xzchick/envy-terminal/"
@@ -26,7 +26,8 @@ cask "envy-terminal" do
   end
 
   caveats <<~EOS
-    Run once to download the local model (about 5 GB):
+    Run once to download the local model, Qwen4 35B-A3B (about 37 GB;
+    it needs Ollama 0.40.21 or newer and about 48 GB of memory):
 
       envy-setup
 
