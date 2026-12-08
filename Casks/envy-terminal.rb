@@ -1,6 +1,6 @@
 cask "envy-terminal" do
-  version "0.2.0"
-  sha256 "7aab286bbbe908a268447e8954420e53679a8e1ed7b027455cc26fd07aceceb9"
+  version "0.2.2"
+  sha256 "ce4e4f8cec4e6c2f6f7ab6d1d7636d87146c6784cf2e07ff2ed457c15f1d2c9a"
 
   url "https://github.com/xzchick/envy-terminal/releases/download/v#{version}/envy-terminal-v#{version}-macos-arm64.tar.gz",
       verified: "github.com/xzchick/envy-terminal/"
